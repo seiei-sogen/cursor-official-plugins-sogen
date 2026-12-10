@@ -108,6 +108,7 @@ Official Cursor plugins for popular developer tools, frameworks, and SaaS produc
 | `business-central` | [Microsoft Dynamics 365 Business Central](third_party/business-central/) | Cursor | Integrations | Work with customers, vendors, items, sales and purchase documents, and the general ledger in Business Central. |
 | `sap-s4hana-cloud` | [SAP S/4HANA Cloud](third_party/sap-s4hana-cloud/) | Cursor | Integrations | Work with business partners, products, sales and purchase orders, supplier invoices, and journal entry items in SAP S/4HANA Cloud. |
 | `dynamics-365-sales` | [Microsoft Dynamics 365 Sales](third_party/dynamics-365-sales/) | Cursor | Integrations | Work with accounts, contacts, leads, opportunities, cases, and activities in Dynamics 365 Sales. |
+| `oracle-fusion-cloud-erp` | [Oracle Fusion Cloud ERP](third_party/oracle-fusion-cloud-erp/) | Cursor | Integrations | Work with payables, receivables, general ledger, cash management, expenses, and tax in Oracle Fusion Cloud Financials. |
 | `square` | [Square](third_party/square/) | Cursor | Integrations | Work with payments, orders, catalog, customers, and invoices. |
 | `tailscale` | [Tailscale](third_party/tailscale/) | Cursor | Integrations | Let Grok Bot reach MCP servers on your private Tailscale network: connect your own tailnet, or your team's company tailnets turned on by a team admin, with each member using their own device. |
 | `highlevel` | [HighLevel](third_party/highlevel/) | Cursor | Integrations | Work with contacts, conversations, opportunities, calendars, and payments. |
@@ -149,7 +150,7 @@ Official Cursor plugins for popular developer tools, frameworks, and SaaS produc
 | `hq` | [HQ](third_party/hq/) | Cursor | Integrations | Read and capture company knowledge, projects, policies, files, and skills, message teammates and bots, and call governed integrations in HQ by Indigo. |
 | `createos` | [CreateOS](third_party/createos/) | Cursor | Integrations | Deploy and manage projects, environments, deployments, domains, logs, cron jobs, security scans, templates, and sandboxes on NodeOps CreateOS. |
 | `fiscal-ai` | [Fiscal.ai](third_party/fiscal-ai/) | Cursor | Integrations | Pull source-linked financials, filings, ratios, prices, segments, KPIs, ownership, fund letters, and news from Fiscal.ai. |
-| `lmty` | [LMTY](third_party/lmty/) | Cursor | Integrations | Read tracked competitors, competitive intelligence reports, change logs, evidence, social mentions, and market feeds for your products, and browse LMTY's public Markets, event timelines, and company, product, and person profiles. |
+| `lmty` | [LMTY](third_party/lmty/) | Cursor | Integrations | Read tracked competitors, competitive intelligence reports, change logs, evidence, social mentions, and market feeds for your products, and browse LMTY's public company, product, and person profiles, with their event calendars and connections. |
 | `sabre-developer-hub` | [Sabre Developer Hub](third_party/sabre-developer-hub/) | Cursor | Integrations | Search and read Sabre Developer Hub documentation, OpenAPI specs, and Sabre-published agent skills for travel APIs, SDKs, and product collections. |
 | `freshbooks` | [FreshBooks](third_party/freshbooks/) | Cursor | Finance and Legal | Manage invoices, clients, expenses, bills, time tracking, and accounting reports. |
 | `campfire` | [Campfire](third_party/campfire/) | Cursor | Finance and Legal | Pull financial statements, ledgers, AR/AP, revenue recognition, and close status, and ask Ember about your books. |
@@ -160,7 +161,7 @@ Official Cursor plugins for popular developer tools, frameworks, and SaaS produc
 | `reddit` | [Reddit](third_party/reddit/) | Cursor | Integrations | Search and read Reddit posts, comments, communities, and profiles. |
 | `lemlist` | [lemlist](third_party/lemlist/) | Cursor | Integrations | Create multichannel outreach campaigns, build and preview sequences, add and enrich leads, manage CRM contacts, work inbox replies, read campaign stats, and check deliverability and DNS health in lemlist. |
 | `apero` | [Apero](third_party/apero/) | Cursor | Integrations | Connect agents to Apero, the restaurant reservation platform built for Québec, through Apero's official MCP server. |
-| `bill` | [BILL](third_party/bill/) | Cursor | Finance and Legal | Work with bills, vendors, invoices, customers, and payments in BILL. |
+| `bill` | [BILL](third_party/bill/) | Cursor | Finance and Legal | Connect BILL to Grok for instant visibility into your company’s payables, receivables, and spend. Search bills, payments, invoices, and card transactions, and summarize what’s due, outstanding, or trending. Access is read-only and runs as each signed-in user: same data, same access, same permissions as BILL itself. |
 | `publer` | [Publer](third_party/publer/) | Cursor | Integrations | Create, schedule, and publish social media posts, manage drafts, ideas, labels, and media, and review analytics and competitor performance in Publer. |
 | `artlist` | [Artlist](third_party/artlist/) | Artlist | Integrations | Generate images, videos, music, and voice-overs with AI, and find licensed music and sound effects in the Artlist catalog. |
 | `capital-one-shopping` | [Capital One Shopping](third_party/capital-one-shopping/) | Cursor | Integrations | Check Capital One Shopping Rewards rates and coupon codes for online stores, compare rewards across retailers, browse featured deals, and view your rewards balance and shopping trip status (US only). |
@@ -264,6 +265,32 @@ Official Cursor plugins for popular developer tools, frameworks, and SaaS produc
 | `planoly` | [Planoly](third_party/planoly/) | Cursor | Integrations | Plan, create, schedule, and analyze social posts, and manage media, brand voice, the Instagram inbox, and automations in Planoly. |
 | `parloa` | [Parloa](third_party/parloa/) | Cursor | Integrations | Review, edit, test, and compare Parloa AI agents, simulations, evaluations, and knowledge. |
 | `zendesk` | [Zendesk](third_party/zendesk/) | Cursor | Integrations | Investigate tickets, customer history, queues, and knowledge, draft replies and internal notes, and update tickets in Zendesk with your existing permissions. |
+| `crimson-health` | [Crimson Health](third_party/crimson-health/) | Cursor | Integrations | Read your Crimson Health medications, labs, wearable trends, and goals, and add journal notes. |
+| `usercall` | [usercall](third_party/usercall/) | Cursor | Integrations | Run voice and text interviews with real users from Cursor, and get themes and real quotes back. |
+| `twelfth` | [Twelfth](third_party/twelfth/) | Cursor | Integrations | Ask about the products, suppliers, sales, inventory, pricing, projects and actions you are allowed to see in your Twelfth workspace. |
+| `fyn` | [FYN](third_party/fyn/) | Cursor | Integrations | Read-only personal finance for AI agents: budgets, receipts, net worth, and bills. |
+| `sitewarming` | [SiteWarming](third_party/sitewarming/) | Cursor | Integrations | Manage your SiteWarming domain portfolio in plain language: domain reports, warming status, guided launches, tracked domains, and DNS setup. |
+| `veriacta` | [VeriActa](third_party/veriacta/) | Cursor | Integrations | Get the official text of EU and national law, read from each government's own source, quoted in full with its citation. |
+| `spiderlook` | [Spiderlook](third_party/spiderlook/) | Cursor | Integrations | Research rivals using your Spiderlook projects, stored posts, ads, website evidence, metrics, signals, and sales battlecards. |
+| `lufthaven` | [Lufthaven](third_party/lufthaven/) | Cursor | Integrations | Live flight status, airport security wait times, Starlink Wi-Fi checks, and Google Flights fare search. |
+| `planewx` | [PlaneWX](third_party/planewx/) | Cursor | Integrations | Weather decision support for general aviation pilots: WX Scores and briefings for your flights, scored against your own aircraft and personal minimums. |
+| `repslog` | [REPSLog](third_party/repslog/) | Cursor | Integrations | Log and review work hours for Real Estate Professional Status (REPS) and short-term rental material participation. |
+| `publora` | [Publora](third_party/publora/) | Cursor | Integrations | Draft, schedule and publish social media posts on LinkedIn, X, Instagram, Threads, TikTok, YouTube, Facebook, Bluesky, Mastodon and Telegram. |
+| `fitnito` | [Fitnito](third_party/fitnito/) | Cursor | Integrations | Gym software for independent gyms and studios. Run your schedule, members and bookings from chat. |
+| `juicer` | [Juicer](third_party/juicer/) | Cursor | Integrations | Find social posts across networks, create and moderate social feeds, read feed analytics, and schedule posts on your connected channels. |
+| `masonry` | [Masonry](third_party/masonry/) | Cursor | Integrations | Make AI videos in your own Masonry workspace: short reels, UGC-style product ads, captioned shorts, voiceovers and music, plus images. |
+| `instafill` | [Instafill.ai](third_party/instafill/) | Cursor | Integrations | Fill any PDF form from your files, saved profiles, or a few lines of text, search your form library, and download the finished document. |
+| `perigon` | [Perigon](third_party/perigon/) | Cursor | Integrations | Search, monitor, and analyze the world's news in real time. |
+| `leanscaper` | [LeanScaper](third_party/leanscaper/) | Cursor | Integrations | Ask about your huddles, LeanBoards, LeanDocs, customers, and jobs in LeanScaper, and create, update, or move cards. |
+| `17track` | [17TRACK](third_party/17track/) | Cursor | Integrations | Track a package by number and see its latest carrier scan, including the time and location when available. |
+| `receiptor-ai` | [Receiptor AI](third_party/receiptor-ai/) | Cursor | Integrations | Get your receipts and invoices ready for your accountant. |
+| `ppc-io` | [PPC.io](third_party/ppc-io/) | Cursor | Integrations | Postclick audits the landing page your ads send people to and tells you what to change on it. |
+| `tripsy` | [Tripsy LLC](third_party/tripsy/) | Cursor | Integrations | Tripsy connects AI assistants to your travel plans. |
+| `proofsource` | [Proofsource](third_party/proofsource/) | Cursor | Integrations | Proofsource shows how AI answer engines (ChatGPT, Claude, Perplexity, Google AI Overviews and more) answer your buyers' questions: whether they name your brand, which competitors they recommend instead, which sources they cite, and whether the fixes you ship move those numbers. |
+| `sleek` | [Sleek](third_party/sleek/) | Cursor | Integrations | Sleek designs real, editable mobile app screens from a plain-language brief. |
+| `gloriads` | [Gloriads](third_party/gloriads/) | Cursor | Integrations | Ask Grok about your Amazon Ads: spend, sales, ACOS, campaigns, keywords, search terms and rules across every marketplace. |
+| `jet` | [JET](third_party/jet/) | Cursor | Integrations | JET city mobility: ask how to get from A to B and get a door-to-door route with a JET shared e-scooter on a live map, with time and price. |
+| `trendwidget` | [TrendWidget](third_party/trendwidget/) | Cursor | Integrations | Live trending searches for Korea, the US and Japan, refreshed about every 10 minutes, with a short summary of why each keyword is trending, related news and breaking headlines. |
 Author values match each plugin’s `plugin.json` `author.name` (Cursor lists `plugins@cursor.com` in the manifest).
 
 ## Repository structure
@@ -285,6 +312,37 @@ plugins/
 │   └── LICENSE
 └── ...
 ```
+
+## Auto-merging new third-party plugins
+
+The [Auto-merge new plugins](.github/workflows/auto-merge-new-plugins.yml) workflow merges a pull request without a human reviewer when all of these are true for its head commit:
+
+- It only adds files inside one new `third_party/<name>/` folder, adds that plugin's entry to `.cursor-plugin/marketplace.json`, and adds its row to the table above. It doesn't edit or remove anything, and it doesn't touch any other plugin, workflow, or file.
+- The new folder holds only `.cursor-plugin/plugin.json`, `mcp.json`, `README.md`, `CHANGELOG.md`, `LICENSE`, and images in `assets/`. No symlinks or executable files.
+- The plugin has no skills, rules, hooks, commands, or agents, and every MCP server is a fixed `https://` URL rather than a local command.
+- The README row's description matches the marketplace entry.
+- The [Validate plugins](.github/workflows/validate-plugins.yml) workflow passed.
+- The review bot posted a `success` commit status with the context `plugin-review/tests`, and that is the newest status with that context.
+
+Everything else, including drafts, waits for a person. [`scripts/check-new-plugin-pr.mjs`](scripts/check-new-plugin-pr.mjs) does the diff check, and you can run it locally with `node scripts/check-new-plugin-pr.mjs origin/main <head>`.
+
+### Posting the review status
+
+After the review bot has tested a submission (connected to its MCP server, listed tools, and made a read-only call), it posts a commit status on the pull request's head commit:
+
+```bash
+gh api repos/cursor/plugins/statuses/<head-sha> \
+  -f state=success \
+  -f context=plugin-review/tests \
+  -f description="Connected, listed 12 tools, read-only call passed" \
+  -f target_url=<link to the test log>
+```
+
+If the tests fail, it posts `state=failure` with the same context. A status belongs to one commit, so any new push needs a new status.
+
+Only accounts with write access to this repository, or GitHub Apps installed on it with the commit statuses permission, can post statuses here, so contributors and workflows running from forks can't. The workflow also ignores the status unless its creator is listed in the `PLUGIN_REVIEW_BOT_LOGINS` repository variable (comma-separated logins, for example `plugin-review[bot]`). Until that variable is set, nothing is merged automatically.
+
+To see what the workflow would decide for a pull request without merging it, run the workflow manually from the Actions tab with the pull request number and leave **merge** off.
 
 ## License
 
